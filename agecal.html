@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> AGE CALCULATOR</title>
+  <link rel="stylesheet" href="agecal.css">
+        <script src="agecal.js"></script>
+    </head>
+    <body>
+       <div class="calc-container">
+
+    <h2>2026 Age Calculator</h2>
+
+    <!-- Section 1: Date of Birth to Age -->
+    <div class="input-group">
+        <label>Enter Date of Birth:</label>
+        <input type="date" id="dobInput">
+        <button onclick="calculateAge()">Calculate Age</button>
+        <p id="ageResult" class="result"></p>
+    </div>
+
+    <hr>
+
+    <!-- Section 2: Age to Birth Year -->
+    <div class="input-group">
+        <label>Enter Your Age:</label>
+        <input type="number" id="ageInput" placeholder="e.g. 25">
+        <button onclick="calculateYear()">Find Birth Year</button>
+        <p id="yearResult" class="result"></p>
+    </div>
+</div>
+ 
+    </body>
+</html>
